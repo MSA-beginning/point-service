@@ -1,0 +1,13 @@
+server:
+  port: 8082
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3308/point_db?allowPublicKeyRetrieval=true&useSSL=false# DB 주소
+    username: root # DB 계정
+    password: 20200129 # DB 비밀번호
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
